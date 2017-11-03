@@ -1,0 +1,1 @@
+El scrum master subira aca que se resolvio en las reuniones, los problemas que se tuvo al hacer una historia de usuario
