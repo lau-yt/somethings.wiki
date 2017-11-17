@@ -11,6 +11,6 @@ Se debe encontrar la manera para que la contraseña al escribirse no muestre lo 
 
 5º reunión: En el día 14/11/17 se creo la historia de usuario, crear pregunta y ver una pregunta. Se realizaron las validaciones correspondientes con respecto a los casos de no completar los campos correspondientes, avisando por pantalla un cartel o un mensaje en el campo de como debería completarlo. Y se le pudo dar un formato agradable a la vista con los botones correspondientes. Por lo tanto, falta las siguientes historias de usuario: listar preguntas y por ultimo crear respuesta.
 
-6º reunión: En el día 15/11/17 se creo la historia de usuario, listar preguntas. Por lo tanto, falta crear una respuesta o varias para una pregunta determinada. Hubo complicaciones con esta ultima ya que aparece como error id no existente. Falta poco para terminarla.
+6º reunión: En el día 15/11/17 se creo la historia de usuario, listar preguntas. Por lo tanto, falta crear una respuesta o varias para una pregunta determinada. Hubo complicaciones con esta ultima ya que aparece como error id de la pregunta (question_id) no existente. Falta poco para terminarla.
 
 7º reunión: En el día 16/11/17 se creo la historia de usuario, crear una respuesta. Y se realizaron cambios con respecto a el formato de la misma y las validaciones correspondientes. Por lo tanto, se pudieron completar todas las historias de usuario. Las cuales fueron terminadas en el tiempo establecido por el cliente y los desarrolladores.
