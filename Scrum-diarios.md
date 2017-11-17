@@ -13,4 +13,4 @@ Se debe encontrar la manera para que la contraseña al escribirse no muestre lo 
 
 6º reunión: En el día 15/11/17 se creo la historia de usuario, listar preguntas. Por lo tanto, falta crear una respuesta o varias para una pregunta determinada. Hubo complicaciones con esta ultima ya que aparece como error id no existente. Falta poco para terminarla.
 
-7º reunión: En el día 14/11/17 se creo la historia de usuario, crear una respuesta. Y se realizaron cambios con respecto a el formato de la misma y las validaciones correspondientes. Por lo tanto, se pudieron completar todas las historias de usuario. Las cuales fueron terminadas en el tiempo establecido por el cliente y los desarrolladores.
+7º reunión: En el día 16/11/17 se creo la historia de usuario, crear una respuesta. Y se realizaron cambios con respecto a el formato de la misma y las validaciones correspondientes. Por lo tanto, se pudieron completar todas las historias de usuario. Las cuales fueron terminadas en el tiempo establecido por el cliente y los desarrolladores.
