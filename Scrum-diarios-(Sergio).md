@@ -1,2 +1,5 @@
 ### El dia 17/11/17 Se realizó la prueba de validación de las historias de usuario del primer sprint con el cliente. En el cual se aceptaron todas, menos 2 que quedarán pendientes para resolver junto con el segundo sprint. Descubrimos que nuestro esfuerzo es de 12 puntos de 20.  El objetivo de aquí en adelante será sobrepasar los 12 puntos o caso contrario mantener ese puntaje de esfuerzo. Para ello se mejorará el control de nuestras versiones y se seguirá manteniendo las reuniones presenciales. 
 Después de que el cliente haya reordenado las historias de usuarios estaremos al tanto del aviso para poder puntuarlas, distribuirlas y realizarlas.
+
+
+En el dia; 22-11-2017 se agregaron 3 nuevas historias , y comenzamos con la planificación, además se aclararon dudas con respecto a una historia de usuario llamada administrar permisos.
