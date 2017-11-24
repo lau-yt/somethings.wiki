@@ -3,3 +3,7 @@ Después de que el cliente haya reordenado las historias de usuarios estaremos a
 
 
 En el dia; 22-11-2017 se agregaron 3 nuevas historias , y comenzamos con la planificación, además se aclararon dudas con respecto a una historia de usuario llamada administrar permisos.
+
+El día 23-11-2017 se realizó la historia ver mi perfil y hubo complicaciones con crear comentario se resolverá en la próxima consulta. Además se crearon datos de prueba para las etiquetas y la Facultad  
+
+El día 24-11-2017 se consiguió migrar la base de datos a PostgreSQL además se solucionaron las dudas respecto a las historias crear comentario y votarrepuesta
