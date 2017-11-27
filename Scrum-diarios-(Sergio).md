@@ -7,3 +7,5 @@ En el dia; 22-11-2017 se agregaron 3 nuevas historias , y comenzamos con la plan
 El día 23-11-2017 se realizó la historia ver mi perfil y hubo complicaciones con crear comentario se resolverá en la próxima consulta. Además se crearon datos de prueba para las etiquetas y la Facultad  
 
 El día 24-11-2017 se consiguió migrar la base de datos a PostgreSQL además se solucionaron las dudas respecto a las historias crear comentario y Calificar respuestas.
+
+El día 27-11-2017 se termino  de implementar la historia ver mi perfil con éxito, se logro resolver un inconveniente con la historia calificar respuestas del la cual se discutieron formas de resolverlo.
