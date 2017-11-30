@@ -11,3 +11,5 @@ El día 24-11-2017 se consiguió migrar la base de datos a PostgreSQL además se
 El día 27-11-2017 se termino  de implementar la historia ver mi perfil con éxito, se logro resolver un inconveniente con la historia calificar respuestas del la cual se discutieron formas de resolverlo.
 
 El día 28-11-2017 se realizaron las historias que quedaron pendientes del anterior Sprint se nos presentó un problema con la puntuacion, aun falta terminar las historias: filtrar preguntas de la Facultad, elegir la mejor respuesta y buscar una preguntar estás se intentarán finalizar mañana.
+
+El día 29-11-2017 se realizaron con éxito la selección de la mejor respuesta y la búsqueda de las preguntas hoy tuvimos problemas con las rutas y el nombre de una columna pero se logró resolver con éxito sólo queda acomodar la interfaz gráfica para tener una presentación amigable y mañana hacemos la verificación antes de presentarlo en la fecha estipulada.
