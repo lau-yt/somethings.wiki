@@ -9,3 +9,6 @@ Se dieron por finalizadas las siguientes historias de usuario: "Administracion d
 
 _**Viernes 8 de diciembre 2017 **_
 Se dieron por finalizadas las siguientes historias de usuario: "Listar preguntas con menos respuestas", "Listar facultades con mas preguntas", "Modificar pregunta" y "Modificar cuenta". Hubo complicaciones con dar de baja mi cuenta  que se resolvera posteriormente. Se modificaron las vistas de manera que al usuario le sea mas sencillo manejarse a traves del sitio. 
+
+_**Sabado 9 de diciembre 2017 **_
+Se dieron por finalizadas "Modificar respuesta" y "Modificar comentario". Se mejoraron las vistas de manera que el usuario le sea mas sencillo manejarse a traves del sitio. 
