@@ -4,5 +4,8 @@ Se realizo la prueba de validacion de la historias de usuario con el cliente. Se
 _**Miercoles 6 de diciembre 2017 **_
 Fueron agregadas 6 historias de usuario y se inicio con la planificacion. Se aclararon dudas con respecto a las historias "Listar preguntas con menos respuestas" y "Listar facultades con mas preguntas". Ademas se despejaron dudas con respecto a la codificacion. Se dieron por finalizadas 3 historias de usuario (Listar comentarios, listar respuestas, listar etiquetas).
 
-_**Miercoles 6 de diciembre 2017 **_
+_**Jueves 7 de diciembre 2017 **_
 Se dieron por finalizadas las siguientes historias de usuario: "Administracion de permisos", "Listar facultades","Modificar/crear facultad","Ver informacion de un perfil". Ademas se arreglo y dio por finalizado dos de las historias rechazadas en el anterior sprint (Crear comentario y calificar). 
+
+_**Viernes 8 de diciembre 2017 **_
+Se dieron por finalizadas las siguientes historias de usuario: "Listar preguntas con menos respuestas", "Listar facultades con mas preguntas", "Modificar pregunta" y "Modificar cuenta". Hubo complicaciones con dar de baja mi cuenta  que se resolvera posteriormente. Se modificaron las vistas de manera que al usuario le sea mas sencillo manejarse a traves del sitio. 
