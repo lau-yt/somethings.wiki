@@ -12,3 +12,6 @@ Se dieron por finalizadas las siguientes historias de usuario: "Listar preguntas
 
 _**Sabado 9 de diciembre 2017 **_
 Se dieron por finalizadas "Modificar respuesta" y "Modificar comentario". Se mejoraron las vistas de manera que el usuario le sea mas sencillo manejarse a traves del sitio. 
+
+_**Lunes 11 de diciembre 2017 **_
+Se resolvieron dudas con respecto a dar de baja de mi cuenta y se dio por finalizada "Eliminar comentarios". En el dia de mañana se trabajara con el eliminar respuesta y eliminar pregunta, ademas de resolver una nueva duda surgida con respecto al busqueda por etiqueta. 
