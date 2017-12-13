@@ -15,3 +15,9 @@ Se dieron por finalizadas "Modificar respuesta" y "Modificar comentario". Se mej
 
 _**Lunes 11 de diciembre 2017 **_
 Se resolvieron dudas con respecto a dar de baja de mi cuenta y se dio por finalizada "Eliminar comentarios". En el dia de mañana se trabajara con el eliminar respuesta y eliminar pregunta, ademas de resolver una nueva duda surgida con respecto al busqueda por etiqueta. 
+
+_**Martes 12 de diciembre 2017 **_
+Se dieron por finalizadas "eliminar respuesta", "eliminar pregunta", "eliminar cuenta", "eliminar mi cuenta" y "busqueda por etiquetas". Mañana se volveran a mejorar las vistas para que el usuario tenga un mejor manejo en el sitio ademas de terminar con el modulo de denuncias. 
+
+_**Miercoles 13 de diciembre 2017 **_
+Se dio por finalizado el modulo de denuncias y se mejoraron las vistas. 
