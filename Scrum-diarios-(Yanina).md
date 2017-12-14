@@ -20,4 +20,4 @@ _**Martes 12 de diciembre 2017 **_
 Se dieron por finalizadas "eliminar respuesta", "eliminar pregunta", "eliminar cuenta", "eliminar mi cuenta" y "busqueda por etiquetas". Mañana se volveran a mejorar las vistas para que el usuario tenga un mejor manejo en el sitio ademas de terminar con el modulo de denuncias. 
 
 _**Miercoles 13 de diciembre 2017 **_
-Se dio por finalizado el modulo de denuncias y se mejoraron las vistas. 
+Se dio por finalizado el modulo de denuncias y se mejoraron las vistas. Se tuvo problemas para subir el proyecto al entorno de heroku. Mañana se intentara consultar y resolver esto ultimo mencionado.
